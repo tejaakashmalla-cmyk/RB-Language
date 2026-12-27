@@ -1,0 +1,80 @@
+{
+  "scopeName": "source.rbl",
+  "patterns": [
+    {
+      "name": "comment.line.number-sign.rbl",
+      "match": "#.*$"
+    },
+    {
+      "name": "string.quoted.double.rbl",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.rbl",
+          "match": "\\\\."
+        }
+      ]
+    },
+    {
+      "name": "string.quoted.single.rbl",
+      "begin": "'",
+      "end": "'",
+      "patterns": [
+        {
+          "name": "constant.character.escape.rbl",
+          "match": "\\\\."
+        }
+      ]
+    },
+    {
+      "name": "meta.function.definition.rbl",
+      "begin": "\\b(define)\\s+([A-Za-z_][A-Za-z0-9_]*)",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.rbl"
+        },
+        "2": {
+          "name": "entity.name.function.rbl"
+        }
+      },
+      "end": "(?=\\n|$)"
+    },
+    {
+      "name": "keyword.control.rbl",
+      "match": "\\b(if|otherwise|repeat|while|from|to|stop|skip|end)\\b"
+    },
+    {
+      "name": "keyword.declaration.rbl",
+      "match": "\\b(keep|change|take|show|define|give|with)\\b"
+    },
+    {
+      "name": "keyword.operator.logical.rbl",
+      "match": "\\b(and|or|not)\\b"
+    },
+    {
+      "name": "constant.language.boolean.rbl",
+      "match": "\\b(true|false)\\b"
+    },
+    {
+      "name": "keyword.operator.rbl",
+      "match": "==|!=|>=|<=|[+*/%=<>-]"
+    },
+    {
+      "name": "constant.numeric.rbl",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    },
+    {
+      "name": "entity.name.function.rbl",
+      "match": "\\b[A-Za-z_][A-Za-z0-9_]*(?=\\s*\\()"
+    },
+    {
+      "name": "keyword.operator.array.rbl",
+      "match": "\\bat\\b"
+    },
+    {
+      "name": "punctuation.section.rbl",
+      "match": "[()\\[\\],]"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿define add with a and b
+    give a + b
+end
+
+keep marks = [80, 90, 75, 85]
+change marks at 2 to 95
+
+show marks
+show marks at 2
+
+keep total = add(marks at 2, 5)
+show total
+
+keep i = 1
+
+repeat while i <= 3
+    show i
+    change i = i + 1
+end
+
+repeat j from 1 to 3
+    if j == 2
+        skip
+    end
+
+    show j
+end
+
+if total >= 100 and not false
+    show "All checks passed"
+end

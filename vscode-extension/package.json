@@ -1,0 +1,73 @@
+{
+    "name":  "rb-language",
+    "displayName":  "RB Language",
+    "description":  "Language support for RB - Rule Breaker Language.",
+    "version":  "0.1.2",
+    "publisher":  "rb-language",
+    "engines":  {
+                    "vscode":  "^1.90.0"
+                },
+    "categories":  [
+                       "Programming Languages"
+                   ],
+    "main":  "./extension.js",
+    "activationEvents":  [
+                             "onCommand:rb.runCurrentFile",
+                             "onCommand:rb.checkCurrentFile",
+                             "onLanguage:rbl"
+                         ],
+    "contributes":  {
+                        "languages":  [
+                                          {
+                                              "id":  "rbl",
+                                              "aliases":  [
+                                                              "RB",
+                                                              "RB Language"
+                                                          ],
+                                              "extensions":  [
+                                                                 ".rbl"
+                                                             ],
+                                              "configuration":  "./language-configuration.json"
+                                          }
+                                      ],
+                        "grammars":  [
+                                         {
+                                             "language":  "rbl",
+                                             "scopeName":  "source.rbl",
+                                             "path":  "./syntaxes/rbl.tmLanguage.json"
+                                         }
+                                     ],
+                        "commands":  [
+                                         {
+                                             "command":  "rb.runCurrentFile",
+                                             "title":  "Run Current RB File",
+                                             "category":  "RB Language"
+                                         },
+                                         {
+                                             "command":  "rb.checkCurrentFile",
+                                             "title":  "Check Current RB File",
+                                             "category":  "RB Language"
+                                         }
+                                     ],
+                        "menus":  {
+                                      "editor/title":  [
+                                                           {
+                                                               "command":  "rb.runCurrentFile",
+                                                               "when":  "resourceLangId == rbl",
+                                                               "group":  "navigation"
+                                                           },
+                                                           {
+                                                               "command":  "rb.checkCurrentFile",
+                                                               "when":  "resourceLangId == rbl",
+                                                               "group":  "navigation"
+                                                           }
+                                                       ]
+                                  },
+                        "configuration":  {
+                                              "title":  "RB Language",
+                                              "properties":  {
+
+                                                             }
+                                          }
+                    }
+}
