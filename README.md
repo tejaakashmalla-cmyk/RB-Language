@@ -9,8 +9,9 @@
 **A beginner-friendly programming language with readable syntax and flexible formatting.**
 
 [![VS Code Version](https://img.shields.io/visual-studio-marketplace/v/rb-language.rb-language?label=VS%20Code&logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language)
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/rb-language.rb-language?logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language)
+[![Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/rb-language.rb-language?logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language)
 [![GitHub Stars](https://img.shields.io/github/stars/tejaakashmalla-cmyk/RB-Language?style=social)](https://github.com/tejaakashmalla-cmyk/RB-Language)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [**Install RB for VS Code**](https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language) · [**Explore the Repository**](https://github.com/tejaakashmalla-cmyk/RB-Language)
 
@@ -146,10 +147,10 @@ RB provides a dedicated Visual Studio Code extension for `.rbl` files.
 
 <div align="center">
 
-### <a href="https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language">Install RB Language</a>
+### Get RB Language for VS Code
 
 <a href="https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language">
-  <img src="https://img.shields.io/badge/Install%20from-VS%20Code%20Marketplace-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install RB Language">
+<img src="https://img.shields.io/badge/Install%20Now-VS%20Code%20Marketplace-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install RB Language">
 </a>
 
 </div>
@@ -179,7 +180,6 @@ Check a program:
 ```powershell
 run check hello.rbl
 ```
-
 
 
 ## Project Architecture
@@ -286,9 +286,15 @@ https://github.com/tejaakashmalla-cmyk/RB-Language
 
 ## License
 
-No software license has been selected yet.
+RB Language is licensed under the **MIT License**.
 
-Until a license is added, all rights are reserved by default. Public availability of this repository does not automatically grant permission to reuse, modify, or redistribute its contents.
+Copyright (c) 2026 Teja Akash Malla.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the conditions of the MIT License.
+
+The copyright notice and permission notice must be included in copies or substantial portions of the software.
+
+See the [LICENSE](LICENSE) file for the complete license terms.
 
 ---
 
@@ -301,5 +307,7 @@ Until a license is added, all rights are reserved by default. Public availabilit
 *Built to explore a different way of programming.*
 
 [GitHub Repository](https://github.com/tejaakashmalla-cmyk/RB-Language) · [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=rb-language.rb-language)
+
+**Created by Teja Akash Malla**
 
 </div>
