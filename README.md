@@ -180,33 +180,7 @@ Check a program:
 run check hello.rbl
 ```
 
-### Using the source code
 
-Install dependencies:
-
-```powershell
-python -m pip install -r requirements.txt
-```
-
-Run a program:
-
-```powershell
-python rb.py run examples/lexer_test.rbl
-```
-
-Check a program:
-
-```powershell
-python rb.py check examples/lexer_test.rbl
-```
-
-Display the version:
-
-```powershell
-python rb.py --version
-```
-
----
 
 ## Project Architecture
 
