@@ -2,7 +2,7 @@
     "name":  "rb-language",
     "displayName":  "RB Language",
     "description":  "Language support for RB - Rule Breaker Language.",
-    "version":  "0.1.2",
+    "version":  "0.1.3",
     "publisher":  "rb-language",
     "engines":  {
                     "vscode":  "^1.90.0"
@@ -69,5 +69,6 @@
 
                                                              }
                                           }
-                    }
+                    },
+    "icon":  "rb-icon.png"
 }
